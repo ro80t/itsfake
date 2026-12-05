@@ -80,7 +80,7 @@
     "release": "bun run build && changeset publish"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^1.0.0",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.1",
     "@sveltejs/kit": "^3.0.1",
     "@tanstack/react-start": "^1.168.60",
@@ -93,7 +93,7 @@
     "h3": "^2.0.2",
     "hono": "^4.13.8",
     "next": "^16.4.0",
-    "oxfmt": "^0.76.0",
+    "oxfmt": "^0.81.0",
     "oxlint": "^1.81.0",
     "tsdown": "^0.23.0",
     "vitest": "^5.0.0"
